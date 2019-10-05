@@ -8,7 +8,7 @@ In order to make introducing, changing, or deprecating rules for coding standard
 
 [Example...](https://github.com/WebDevStudios/php-coding-standards/issues/17)
 
-## PSR & CSR
+## CSR not PSR
 
 `PSR` stands for PHP Standards Recommendation, but since this workflow will encompass all our coding standards, we will change the abbreviation to `CSR` for Coding Standards Recommendation.
 
@@ -18,13 +18,19 @@ Obviously the work towards establishing a new standard change, deprecation, or a
 
 ## Roles
 
+### Working Group
+
+Unlike the PHP PSR standard, all you need to form a group is an editor and a sponsor, (2) people. But the more people you have involved, the more likely the support you will show to get a CSR through.
+
 ### Editor
 
-Is the only person in the working group allowed to change the content of the specification (issue content) outlining the final content of the proposed change to be reviewed. This is usually the person suggesting the change, but doesn't have to be.
+In difference from the PHP PSR standard, this is the person suggesting the change and is in charge of seeing the proposal through to the review process and implementation. The editor is the only one allowed to edit the specifications of the change to be reviewed (issue content) until it is in review.
 
 ### Sponsor
 
-At WebDevStudios, this is a Senior Developer or Lead who will advise the working group on the overall proposal (even if they disagree with the change). If someone outside of WebDevStudios is proposing a change, please ping @aubreypwd or @greg to see if anyone is interested in supporting the change.
+At WebDevStudios, this is a Senior Developer or Lead who will advise and support the editor in the overall proposal (even if they disagree with the change). If someone outside of WebDevStudios is proposing a change, please ping @aubreypwd or @greg to see if anyone is interested.
+
+In the review step, the sponsor is the only one allowed to change the specifications of the CSR.
 
 ### WebDevStudios Core Committee
 
@@ -51,27 +57,25 @@ _________________
 
 To begin the proposed changes, a Github issue must be created to document and track discussion on the proposed change. The content of the issue (not comments) must contain all the details of the proposal all the way through the review phase, when it should be finalized. But, at the Pre-Draft phase, it does not have to be complete. 
 
-Describe, briefly, the change in the title of the issue.
+- Describe, briefly, the change in the title of the issue.
+- Add the tag `WDS-CSR` to the issue.
+- Discussion and editing of the overall issue content will begin.
 
-Add the tag **`WDS-CSR`** to the issue.
-
-Discussion and editing of the overall issue content will begin.
-
-Assign the people involved to the ticket and document (in the issue content), at minimum, who the Editor and Sponsor is. The ticket should have at least 5 people assigned to it per the PHP PSR guidelines. 
+Assign the people involved to the ticket and document (in the issue content), at minimum, who the Editor and Sponsor is. The ticket should have at least 2 people assigned to it that are the editor and sponsor.
 
 ## Draft Status
 
-Once the proposal is out of the Pre-Draft status, you may request that a WebDevStudios Core Committee assign the `WDS-CSR/Draft` label to the ticket and they will also assign the issue a WDS-CSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-CSR-1` and all involved issues, PR's, etc must be assigned that label as well as a collection. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-CSR issue, please.
+Once the proposal is out of the Pre-Draft status, you may request that a WDS Core Committee member assign the `WDS-CSR/Draft` label to the ticket and they will also assign the issue a WDS-CSR number and an issue label will be created with the same number, e.g. `WDS-CSR-1` and all involved issues, PR's, etc must be assigned that label as well as a collection. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-CSR issue, please.
 
 Editing and discussion on the WDS-CSR will continue.
 
 ## Review Status
 
-Once a WDS-CSR is ready for review, remove the `WDS-CSR/Draft` label and add the `WDS-CSR/Review` label to it. No major changes to the proposal must be made for four weeks so that everyone else can review it and discuss it in the comments. If any major changes need to be made, put back in `WDS-CSR/Draft` status. Once ready for review again, add the `WDS-CSR/Review` tag again to it and start another four week review process.
+Once a WDS-CSR is ready for review, ask a WDS Core Committee Member to remove the `WDS-CSR/Draft` label and add the `WDS-CSR/Review` label to it. No major changes to the proposal must be made for four weeks onward, so that everyone else can review it and discuss it in the comments. If any major changes need to be made, put back in `WDS-CSR/Draft` status. Once ready for review again, we re-add the `WDS-CSR/Review` tag again to it and start another four week review process.
 
-A WDS-CSR in Review status must contain (in the issue content) at least:
+A WDS-CSR in Review status must have, at least:
 
-- 5 people assigned to the ticket
+- 2 people assigned to the ticket, an editor, and a sponsor clearly documented
 - Implementations on two WebDevStudio's projects
 - Complete issue content that has the content noted in **WDS-CSR Format** below
 - A PR against `master` with all the proposed changes with the correct branch name
@@ -82,7 +86,7 @@ Once a CSR is put in Review status, it must be posted to the company Slack for r
 
 Since this is not related to PHP directly, the definition of a trial implementation is:
 
-The proposed changes must be collected in a branch (on Github) called by the same WDS-CSR number, e.g. `WDS-CSR-1` so it can be installed easily via `xxx install ...webdevstudios/*-coding-standards@dev-WDS-CSR-1` at the time of review. It must also be installed on two WebDevStudios projects on a branch with the same name so that the proposed change can be seen on two live projects and those projects need to be noted in the issue content.
+The proposed changes must be collected in a branch (on Github) called by the same WDS-CSR number, e.g. `WDS-CSR-1` so it can be installed easily via `xxx install ...webdevstudios/*-coding-standards@dev-WDS-CSR-1` at the time of review. It must also be installed on two WebDevStudios projects on a branch with the same name so that the proposed change can be seen on two live projects and those projects need to be noted in the issue content (note, for client projects they can be noted in Slack).
 
 ### WDS-CSR Issue Content Format
 
@@ -90,7 +94,7 @@ When an issue is created for a WDS-CSR, it's content (not comments) must contain
 
 #### Working Group Information
 
-Who is the Editor, who is the sponsor, who are the 3 interested individuals. Any other people of note.
+Who is the Editor, who is the sponsor?
 
 #### The Proposal
 
@@ -129,20 +133,20 @@ _________
 
 Once in a review state, and four weeks after it had been entered into Review state, it may be:
 
-# `WDS-CSR/Accepted`
+### `WDS-CSR/Accepted`
 
 Once the WebDevStudios Core Committee has decided on implementing the change, the process will begin to implement and release the change. The `WDS-CSR/Accepted` tag will be added by a core committee member. We may change the involved PR(s) base to an upcoming release branch.
 
 At this point the working group is dissolved and the Editor and Sponsor will help see the changes through.
 
-# `WDS-CSR/Deprecated`
+##### `WDS-CSR/Deprecated`
 
-Same as documented in PHP PSR.
+Same as documented in PHP PSR if another CSR does it better. Will be rare.
 
-# `WDS-CSR/Abandoned`
+_______________
 
-After 60 days of non-involvement towards a Review status of a CSR, we may mark it as abandoned. In order to re-introduce it, it must start back at the Draft stage per the PHP PSR workflow.
+During any state of the CSR, it may be get flagged as:
 
-# Project Referendum
+##### `WDS-CSR/Abandoned`
 
-Does not apply here.
+After 60 days of non-involvement towards a Review status of a CSR, we may mark it as abandoned. In order to re-introduce it, it must start back at the Draft stage per the workflow info above.
