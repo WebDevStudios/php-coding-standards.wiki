@@ -111,6 +111,8 @@ Link to the PR that implements the entire change against `master` here on Github
 
 _________
 
+Once in a review state, and four weeks after it had been entered into Review state, it may be:
+
 # `WDS-CSR/Accepted`
 
 Once the WebDevStudios Core Committee has decided on implementing the change, the process will begin to implement and release the change. The `WDS-CSR/Accepted` tag will be added by a core committee member. We may change the involved PR(s) base to an upcoming release branch.
