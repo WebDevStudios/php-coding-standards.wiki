@@ -4,6 +4,8 @@ _______________________
 
 In order to make introducing or deprecating rules for coding standards, we sill use PHP's own [PSR workflow](https://www.php-fig.org/bylaws/psr-workflow/) as a guideline for all WebDevStudios coding standards. Please review the rest of this document on specific differences we'll use.
 
+[Example...](https://github.com/WebDevStudios/php-coding-standards/issues/17)
+
 ## FIG
 
 Obviously the work towards establishing a new standard change, deprecation, or addition will all be for WebDevStudios as a whole, not the PHP FIG.
