@@ -4,6 +4,8 @@ ________________
 
 If you are planning on using php-coding-standards and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
 
+_______________
+
 ## Remove WDS-Coding-Standards
 
 If you previously installed [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards) is deprecated, to uninstall:
@@ -15,6 +17,8 @@ composer global remove webdevstudios/wds-coding-standards
 If you are unsure, use `composer global info` and look for `webdevstudios/wds-coding-standards` in the list. If it's there, you should uninstall it.
 
 This will disable all your JS, PHP, and SASS linting. You will also need to setup [js-coding-standards](https://github.com/WebDevStudios/js-coding-standards) and [css-coding-standards](https://github.com/WebDevStudios/css-coding-standards).
+
+____________
 
 ## Remove `phpcs` if it's installed globally
 
