@@ -10,7 +10,17 @@ In order to make introducing, changing, or deprecating rules for coding standard
 
 Obviously the work towards establishing a new standard change, deprecation, or addition will all be for WebDevStudios as a whole, not the PHP FIG.
 
-## WebDevStudios Core Committee
+## Roles
+
+### Editor
+
+Is the only on allowed to change the content of the specification (issue content) outlining the final content of the proposed change.
+
+### Sponsor
+
+The person in charge of bringing proposed changes up with the WebDevStudios Core Committee.
+
+### WebDevStudios Core Committee
 
 The WebDevStudios Core Committee currently consists of:
 
