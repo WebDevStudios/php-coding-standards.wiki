@@ -14,11 +14,11 @@ Obviously the work towards establishing a new standard change, deprecation, or a
 
 ### Editor
 
-Is the only on allowed to change the content of the specification (issue content) outlining the final content of the proposed change.
+Is the only person in the working group allowed to change the content of the specification (issue content) outlining the final content of the proposed change to be reviewed.
 
 ### Sponsor
 
-The person in charge of bringing proposed changes up with the WebDevStudios Core Committee.
+At WebDevStudios, this is a Senior Developer or Lead who will advise the working group on the overall proposal (even if they disagree with the change). If someone outside of WebDevStudios is proposing a change, please ping @aubreypwd or @greg to see if anyone is interested in supporting the change.
 
 ### WebDevStudios Core Committee
 
