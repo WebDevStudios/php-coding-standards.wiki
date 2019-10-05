@@ -76,6 +76,8 @@ A WDS-CSR in Review status must contain (in the issue content) at least:
 - Complete issue content that has the content noted in **WDS-CSR Format** below
 - A PR against `master` with all the proposed changes with the correct branch name
 
+Once a CSR is put in Review status, it must be posted to the company Slack for review by the entire company. In four weeks from this status, it will be reviewed.
+
 ### Trial Implementations
 
 Since this is not related to PHP directly, the definition of a trial implementation is:
