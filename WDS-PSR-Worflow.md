@@ -2,7 +2,7 @@ _This is a WIP_
 
 _______________________
 
-In order to make introducing or deprecating rules for coding standards, we sill use PHP's own [PSR workflow](https://www.php-fig.org/bylaws/psr-workflow/) as a guideline for all WebDevStudios coding standards. Please review the rest of this document on specific differences we'll use.
+In order to make introducing, changing, or deprecating rules for coding standards easier, we sill use PHP's own [PSR workflow](https://www.php-fig.org/bylaws/psr-workflow/) as a guideline for all WebDevStudios coding standards. Please review the rest of this document on specific differences we'll use.
 
 [Example...](https://github.com/WebDevStudios/php-coding-standards/issues/17)
 
