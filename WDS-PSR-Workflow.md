@@ -1,4 +1,4 @@
-_This is a WIP_
+_This Workflow, itself, is in Draft & Trial format and is currently being edited for an accurate process for changing WebDevStudios own Coding Standards._
 
 _______________________
 
