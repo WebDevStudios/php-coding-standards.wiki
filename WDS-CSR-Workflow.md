@@ -108,3 +108,23 @@ Links to at least two projects where this has been implemented (remember, using 
 #### Code Changes
 
 Link to the PR that implements the entire change against `master` here on Github (also with the same branch name as the WDS-CSR, e.g. `WDS-CSR-1`).
+
+_________
+
+# `WDS-CSR/Accepted`
+
+Once the WebDevStudios Core Committee has decided on implementing the change, the process will begin to implement and release the change. The `WDS-CSR/Accepted` tag will be added by a core committee member. We may change the involved PR(s) base to an upcoming release branch.
+
+At this point the working group is dissolved and the Editor and Sponsor will help see the changes through.
+
+# `WDS-CSR/Deprecated`
+
+Same as documented in PHP PSR.
+
+# `WDS-CSR/Abandoned`
+
+After 60 days of non-involvement towards a Review status of a CSR, we may mark it as abandoned. In order to re-introduce it, it must start back at the Draft stage per the PHP PSR workflow.
+
+# Project Referendum
+
+Does not apply here.
