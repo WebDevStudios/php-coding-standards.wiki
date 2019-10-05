@@ -6,6 +6,10 @@ In order to make introducing, changing, or deprecating rules for coding standard
 
 [Example...](https://github.com/WebDevStudios/php-coding-standards/issues/17)
 
+## PSR & CSR
+
+`PSR` stands for PHP Standards Recommendation, but since this workflow will encompass all our coding standards, we will change the abbreviation to `CSR` for Coding Standards Recommendation.
+
 ## FIG
 
 Obviously the work towards establishing a new standard change, deprecation, or addition will all be for WebDevStudios as a whole, not the PHP FIG.
@@ -27,13 +31,13 @@ The WebDevStudios Core Committee currently consists of:
 - Greg Rickaby, Directory of Engineering
 - Aubrey Portwood, Project Owner
 
-## Establishing a Pre-Draft WDS-PSR
+## Establishing a Pre-Draft WDS-CSR
 
 To begin the proposed changes, a Github issue must be created to document and track discussion on the proposed change. The content of the issue (not comments) must contain all the details of the proposal all the way through the review phase, when it should be finalized. But, at the Pre-Draft phase, it does not have to be complete. 
 
 Describe, briefly, the change in the title of the issue.
 
-Add the tag **`WDS-PSR`** to the issue.
+Add the tag **`WDS-CSR`** to the issue.
 
 Discussion and editing of the overall issue content will begin.
 
@@ -41,30 +45,30 @@ Assign the people involved to the ticket and document (in the issue content), at
 
 ## Draft Status
 
-Once the proposal is out of the Pre-Draft status, assign the `WDS-PSR/Draft` label to the ticket and a WebDevStudios Core Committee Member will assign the issue a WDS-PSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-PSR-1` and all involved issues, PR's, etc must be assigned that label as well. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-PSR issue, please.
+Once the proposal is out of the Pre-Draft status, assign the `WDS-CSR/Draft` label to the ticket and a WebDevStudios Core Committee Member will assign the issue a WDS-CSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-CSR-1` and all involved issues, PR's, etc must be assigned that label as well. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-CSR issue, please.
 
-Editing and discussion on the WDS-PSR will continue.
+Editing and discussion on the WDS-CSR will continue.
 
 ## Review Status
 
-Once a WDS-PSR is ready for review, remove the `WDS-PSR/Draft` label and add the `WDS-PSR/Review` label to it. No major changes to the proposal must be made for four weeks so that everyone else can review it and discuss it in the comments. If any major changes need to be made, put back in `WDS-PSR/Draft` status. Once ready for review again, add the `WDS-PSR/Review` tag again to it and start another four week review process.
+Once a WDS-CSR is ready for review, remove the `WDS-CSR/Draft` label and add the `WDS-CSR/Review` label to it. No major changes to the proposal must be made for four weeks so that everyone else can review it and discuss it in the comments. If any major changes need to be made, put back in `WDS-CSR/Draft` status. Once ready for review again, add the `WDS-CSR/Review` tag again to it and start another four week review process.
 
-A WDS-PSR in Review status must contain (in the issue content) at least:
+A WDS-CSR in Review status must contain (in the issue content) at least:
 
 - 5 people assigned to the ticket
 - Implementations on two WebDevStudio's projects
-- Complete issue content that has the content noted in **WDS-PSR Format** below
+- Complete issue content that has the content noted in **WDS-CSR Format** below
 - A PR against `master` with all the proposed changes with the correct branch name
 
 ### Trial Implementations
 
 Since this is not related to PHP directly, the definition of a trial implementation is:
 
-The proposed changes must be collected in a branch (on Github) called by the same WDS-PSR number, e.g. `WDS-PSR-1` so it can be installed easily via `xxx install ...webdevstudios/*-coding-standards@dev-WDS-PSR-1` at the time of review. It must also be installed on two WebDevStudios projects on a branch with the same name so that the proposed change can be seen on two live projects and those projects need to be noted in the issue content.
+The proposed changes must be collected in a branch (on Github) called by the same WDS-CSR number, e.g. `WDS-CSR-1` so it can be installed easily via `xxx install ...webdevstudios/*-coding-standards@dev-WDS-CSR-1` at the time of review. It must also be installed on two WebDevStudios projects on a branch with the same name so that the proposed change can be seen on two live projects and those projects need to be noted in the issue content.
 
-### WDS-PSR Issue Content Format
+### WDS-CSR Issue Content Format
 
-When an issue is created for a WDS-PSR, it's content (not comments) must contain at minimum (upon review):
+When an issue is created for a WDS-CSR, it's content (not comments) must contain at minimum (upon review):
 
 #### Working Group Information
 
@@ -97,8 +101,8 @@ This acts a bit like a timeline of the decisions made up until review.
 
 #### Implementations
 
-Links to at least two projects where this has been implemented (remember, using the same branch name as your WDS-PSR, e.g. `WDS-PSR-1`).  
+Links to at least two projects where this has been implemented (remember, using the same branch name as your WDS-CSR, e.g. `WDS-CSR-1`).  
 
 #### Code Changes
 
-Link to the PR that implements the entire change against `master` here on Github (also with the same branch name as the WDS-PSR, e.g. `WDS-PSR-1`).
+Link to the PR that implements the entire change against `master` here on Github (also with the same branch name as the WDS-CSR, e.g. `WDS-CSR-1`).
