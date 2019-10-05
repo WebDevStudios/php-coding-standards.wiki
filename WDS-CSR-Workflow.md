@@ -45,7 +45,7 @@ Assign the people involved to the ticket and document (in the issue content), at
 
 ## Draft Status
 
-Once the proposal is out of the Pre-Draft status, assign the `WDS-CSR/Draft` label to the ticket and a WebDevStudios Core Committee Member will assign the issue a WDS-CSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-CSR-1` and all involved issues, PR's, etc must be assigned that label as well. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-CSR issue, please.
+Once the proposal is out of the Pre-Draft status, you may request that a WebDevStudios Core Committee assign the `WDS-CSR/Draft` label to the ticket and they will also assign the issue a WDS-CSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-CSR-1` and all involved issues, PR's, etc must be assigned that label as well as a collection. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-CSR issue, please.
 
 Editing and discussion on the WDS-CSR will continue.
 
