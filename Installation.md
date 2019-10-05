@@ -1,0 +1,1 @@
+See [here](https://github.com/WebDevStudios/php-coding-standards#how-to-install).
