@@ -1,8 +1,18 @@
 _This Workflow, itself, is in Draft & Trial format and is currently being edited for an accurate process for changing WebDevStudios own Coding Standards._
 
-_______________________
+________________
 
-## WebDevStudios Coding Standards Recommendation Workflow
+#### Summary
+
+- Form a working group
+- Work on proposal documentation and code changes
+- Get in Draft Status (get CSR number)
+- Get in Review Status
+- Four week review process
+- Accept, Deprecate, Abandon
+
+____________
+
 
 In order to make introducing, changing, or deprecating rules for coding standards easier, we sill use PHP's own [PSR workflow](https://www.php-fig.org/bylaws/psr-workflow/) as a guideline for all WebDevStudios coding standards changes. Please review the rest of this document on specific differences we'll use.
 
