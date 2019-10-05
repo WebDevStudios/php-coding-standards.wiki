@@ -14,7 +14,7 @@ Obviously the work towards establishing a new standard change, deprecation, or a
 
 ### Editor
 
-Is the only person in the working group allowed to change the content of the specification (issue content) outlining the final content of the proposed change to be reviewed.
+Is the only person in the working group allowed to change the content of the specification (issue content) outlining the final content of the proposed change to be reviewed. This is usually the person suggesting the change, but doesn't have to be.
 
 ### Sponsor
 
