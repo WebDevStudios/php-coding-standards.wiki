@@ -35,3 +35,37 @@ You can find out what standards you are using by:
 ___________________
 
 Then install using steps found [here](https://github.com/WebDevStudios/php-coding-standards).
+
+__________
+
+## Editor Configuration
+
+If you're coming from WDS-Coding-Standards, you likely have it configured for your global setup. For instance, in Sublime Text 3's `phpcs` package, it looks like this:
+
+```json
+      "phpcs": {
+          "disable": false,
+          "executable": "~/.composer/vendor/bin/phpcs",
+          "args": [
+              "--standard=WebDevStudios"
+          ],
+          "excludes": [],
+      },
+```
+
+You'll want to disable both the `executable` path and your `--standard` setting:
+
+```json
+      "phpcs": {
+          "disable": false,
+          // "executable": "/Users/aubreypwd/.composer/vendor/bin/phpcs",
+          "args": [
+            // "--standard=WebDevStudios"
+          ],
+          "excludes": [],
+      },
+```
+
+This will allow your editor to detect the `phpcs` executable in your project, and use the standard automatically set when you install it.
+
+**Note, specifics of your editor will vary.**
