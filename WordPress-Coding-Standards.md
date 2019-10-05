@@ -1,1 +1,1 @@
-Our rules extend [WordPress Coding Standards](https://github.com/WordPress/WordPress-Coding-Standards)
+Our rules extend [WordPress Coding Standards](https://github.com/WordPress/WordPress-Coding-Standards), specifically [WordPress-Extra](https://github.com/WordPress/WordPress-Coding-Standards/tree/develop/WordPress-Extra).
