@@ -33,6 +33,20 @@ The WebDevStudios Core Committee currently consists of:
 - Greg Rickaby, Directory of Engineering
 - Aubrey Portwood, Project Owner
 
+### Voting
+
+WebDevStudios CSR's will not undergo any voting process. Once in a review state, the WDS Core Committee alone will make the decision. The Director of Engineering gets the final say and the final vote and can veto or approve any CSR at anytime.
+
+### Elections
+
+The WDS Core Committee is assigned by the Director of Engineering.
+
+## Licensing Policies
+
+Does not apply, WebDevStudios coding standards may be re-licensed at any time and may even be made private.
+
+_________________
+
 ## Establishing a Pre-Draft WDS-CSR
 
 To begin the proposed changes, a Github issue must be created to document and track discussion on the proposed change. The content of the issue (not comments) must contain all the details of the proposal all the way through the review phase, when it should be finalized. But, at the Pre-Draft phase, it does not have to be complete. 
