@@ -1,1 +1,2 @@
-Please see the sidebar for more content.
+Welcome to the php-coding-standards wiki!
+
