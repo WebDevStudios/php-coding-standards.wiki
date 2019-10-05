@@ -58,9 +58,7 @@ You'll want to disable both the `executable` path and your `--standard` setting:
 ```json
       "phpcs": {
           "disable": false,
-          // "executable": "/Users/aubreypwd/.composer/vendor/bin/phpcs",
           "args": [
-            // "--standard=WebDevStudios"
           ],
           "excludes": [],
       },
