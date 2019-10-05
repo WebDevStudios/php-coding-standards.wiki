@@ -31,7 +31,7 @@ Assign the people involved to the ticket and document (in the issue content), at
 
 ## Draft Status
 
-Once the proposal is out of the Pre-Draft status, assign the `WDS-PSR-Draft` label to the ticket and a WebDevStudios Core Committee Member will assign the issue a WDS-PSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-PSR-1` and all involved issues, PR's, etc must be assigned that label as well. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-PSR issue, please.
+Once the proposal is out of the Pre-Draft status, assign the `WDS-PSR/Draft` label to the ticket and a WebDevStudios Core Committee Member will assign the issue a WDS-PSR number in line with the workflow above. An issue label will be created with the same number, e.g. `WDS-PSR-1` and all involved issues, PR's, etc must be assigned that label as well. If there are communications outside of Github, please ensure to link to it in the comments of the WDS-PSR issue, please.
 
 Editing and discussion on the WDS-PSR will continue.
 
