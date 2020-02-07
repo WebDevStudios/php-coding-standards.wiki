@@ -18,3 +18,5 @@ If it has to go out immediately follow the same process, except for for #3 and #
 All releases should go on a release branch. When ready to release, make sure README/Changelog and version updates are made on the release branch, then merge into `master` and tag with appropriate tag.
 
 For `js-coding-standards` and `css-coding-standards` run `npm version --no-git-tag-version <tag>` _without a `v` in front of it_.
+
+Login to WebDevStudio's packagist.org profile or npmjs.com and update related package.
