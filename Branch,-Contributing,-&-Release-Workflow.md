@@ -13,6 +13,6 @@ If your fix is not a hotfix, follow the below strategy:
 
 If it has to go out immediately follow the same process, except for for #3 and #4 merge directly into master and release.
 
-## Release
+## Releases
 
 All releases should go on a release branch, the most common one will be `release/next` but others may exist for other milestones (except for hotfixes). When ready to release, make sure README/Changelog and version updates are made on the release branch, then merge into `master` and tag with appropriate tag.
