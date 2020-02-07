@@ -20,3 +20,7 @@ All releases should go on a release branch. When ready to release, make sure REA
 For `js-coding-standards` and `css-coding-standards` run `npm version --no-git-tag-version <tag>` _without a `v` in front of it_.
 
 Login to WebDevStudio's packagist.org profile or npmjs.com and update related package.
+
+## `master`
+
+`master` should _always_ contain only the stable code, no code that is in-development. That should be in the release branches. As soon as a release branch makes it into `master` a tag _must_ be added. **Do not merge any branches directly into `master`**.
