@@ -4,8 +4,8 @@ ________
 
 If your fix is not a hotfix, follow the below strategy:
 
-1. Branch off `master` (or branch off a release branch)
-2. Submit PR against `master`
+1. Branch off `master` or `release/next`
+2. Submit PR against `master` or `release/next`
 3. Merge into `release/next`
 4. Code will go out with next release
 
