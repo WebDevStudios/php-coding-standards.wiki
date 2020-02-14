@@ -30,13 +30,14 @@ If your proposal moves on to this step, now we need to experiment with the propo
 
 - Work on your implementation on a `csr-#/clever-branch-name` branch (but don't create a pull request yet)
 - Implement on at least (1) project that exemplifies the change with instructions on how to test that are easy to follow (a demo may be requested if it's too complicated)
+- Document the coding standard change in the `README.md`/Changelog under a `## NEXT` heading
 
 **Please do not create a Pull Request at this time! Just work on your branch.**
 
 When you are ready, add `CSR/Testing` label to the issue to indicate it's ready for testing. Anyone is invited to test the implementation and show their support, and the project lead will test as well. If implementation is not going well, the issue could be closed out and the CSR abandoned with feedback. But, if things are going well, the Project Lead will add the `CSR/Adopting` label to the issue indicating we plan on adopting the CSR and that it is moving in the right direction.
 
-At this point work will continue to finalize the issue and a pull request (do not issue pull requests until Adopting label is added) will be submitted to close the CSR issue.
+At this point work will continue to finalize the issue and a pull request will be submitted to finalize the change and close out the CSR issue.
 
 ## Code Review & Merge
 
-Once ready, the Pull Request will undergo a code review and further testing until it is merged into a release branch or master for immediate release into the wild! The issue and pull request will get closed.
+Once the Pull Request is submitted it will undergo a code review and further testing until it is merged into a release branch or master for immediate release into the wild! The issue and pull request will get closed.
