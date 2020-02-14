@@ -14,29 +14,25 @@ If you previously installed [WDS-Coding-Standards](https://github.com/WebDevStud
 composer global remove webdevstudios/wds-coding-standards
 ```
 
-If you are unsure, use `composer global info` and look for `webdevstudios/wds-coding-standards` in the list. If it's there, you should uninstall it.
-
-This will disable all your JS, PHP, and SASS linting. You will also need to setup [js-coding-standards](https://github.com/WebDevStudios/js-coding-standards) and [css-coding-standards](https://github.com/WebDevStudios/css-coding-standards).
+This will disable all your JS, PHP, and SASS linting though, so please also see upgrade guides for [js-coding-standards](https://github.com/WebDevStudios/js-coding-standards/wiki/Upgrade-Guide) and [css-coding-standards](https://github.com/WebDevStudios/css-coding-standards/wiki/Upgrade-Guide). You will also need to setup [js-coding-standards](https://github.com/WebDevStudios/js-coding-standards) and [css-coding-standards](https://github.com/WebDevStudios/css-coding-standards).
 
 ____________
 
 ## Remove `phpcs` if it's installed globally
 
-If you have [phpcs](https://github.com/squizlabs/PHP_CodeSniffer) installed via composer globally, make sure it is removed via:
+If you have [phpcs](https://github.com/squizlabs/PHP_CodeSniffer) installed via composer globally, you may want to remove it via:
 
 ```bash
 composer global remove squizlabs/php_codesniffer
 ```
 
-Note, you do not need to do this step, e.g. if you are running other standards globally, but it will reduce conflicts when installing. If you are running any other standards other than WordPress and WebDevStudios, I recommend you follow this step.
+Note, you do not need to do this step, e.g. if you are running other standards globally, but it will reduce conflicts when installing. If you _are not_ running any other standards other than WordPress and WebDevStudios, I recommend you follow this step.
 
 You can find out what standards you are using by:
 
 ```bash
 ~/.composer/vendor/bin/phpcs -i
 ```
-
-___________________
 
 Then install using steps found [here](https://github.com/WebDevStudios/php-coding-standards).
 
@@ -70,4 +66,3 @@ You'll want to disable both the `executable` path and your `--standard` setting:
 
 This will allow your editor to detect the `phpcs` executable in your project, and use the standard automatically set when you install it.
 
-**Note, specifics of your editor will vary.**
