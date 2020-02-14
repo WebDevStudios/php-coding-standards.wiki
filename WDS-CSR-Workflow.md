@@ -2,8 +2,8 @@ _This Workflow, itself, is in Draft & Trial format and is currently being edited
 
 __________________
 
-Project Lead: Aubrey Portwood <aubrey@webdevstudios.com>
-Director of Engineering: Greg Rickaby <greg@webdevstudios.com>
+- Project Lead: Aubrey Portwood <aubrey@webdevstudios.com>
+- Director of Engineering: Greg Rickaby <greg@webdevstudios.com>
 
 _______________
 
