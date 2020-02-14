@@ -1,7 +1,3 @@
-_Draft/WIP_
-
-________________
-
 If you are planning on using `php-coding-standards` and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
 
 _______________
