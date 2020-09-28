@@ -21,10 +21,9 @@ For all NPM packages, run `npm version --no-git-tag-version <tag>` _without a `v
 
 - [ ] Bump version in README
 - [ ] Bump version in `package*.json` using `npm version --no-git-tag-version <tag>`
-- [ ] `npm publish`
 - [ ] Add Tag to Git
-- [ ] Update Release in Github 
 - [ ] Run `npx npm-pack-all` and upload `.tar.gz` with the release
+- [ ] `npm publish` to npmjs.org
 
 ### Composer Packages
 
