@@ -1,4 +1,4 @@
-For `php-coding-standards`, `js-coding-standards`, and `css-coding-standards` we use this workflow to contribute:
+For `php-coding-standards`, `js-coding-standards`, and `css-coding-standards` we use this workflow to contribute and release packages:
 
 ________
 
@@ -7,7 +7,7 @@ If your fix is not a hotfix, follow the below strategy:
 1. Branch off `master`
 2. Submit PR against `master` (add notes in `README.md` to `Unreleased` section)
 3. Merge into `master`
-4. Code will go out with that release
+4. Code will go out with that release later
 
 ## Releases
 
@@ -15,9 +15,13 @@ Releases no longer go into release branches, instead `master` may be dirty and w
 
 #### `js-*` Packages
 
-For `js-coding-standards` and `css-coding-standards` run `npm version --no-git-tag-version <tag>` _without a `v` in front of it_, `git tag <tag>; git push --tags`, and run `npm publish`. 
+For all NPM packages, run `npm version --no-git-tag-version <tag>` _without a `v` in front of it please_, and `git tag <tag>; git push --tags`, and run `npm publish`.
 
-Login to WebDevStudio's packagist.org profile or npmjs.com and update related package settings.
+## `php-*`
+
+For PHP Coding Standards, which uses Composer simply tag a new release and login to WebDevStudio's packagist.org profile or npmjs.com and update related package settings.
+
+---
 
 ## `master`
 
