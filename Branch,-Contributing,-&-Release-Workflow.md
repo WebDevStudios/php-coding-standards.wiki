@@ -13,11 +13,11 @@ If your fix is not a hotfix, follow the below strategy:
 
 Releases no longer go into release branches, instead `master` may be dirty and when ready for release:
 
-#### `js-*` Packages
+### NPM Packages
 
 For all NPM packages, run `npm version --no-git-tag-version <tag>` _without a `v` in front of it please_, and `git tag <tag>; git push --tags`, and run `npm publish`.
 
-## `php-*`
+## Composer Packages
 
 For PHP Coding Standards, which uses Composer simply tag a new release and login to WebDevStudio's packagist.org profile or npmjs.com and update related package settings.
 
