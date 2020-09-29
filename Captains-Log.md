@@ -13,7 +13,7 @@ Okay, now that I have JS out of the way, time to start doing the same with PHP..
     - There are a couple ways to fix this issue, one is to have combo-packages, e.g. `@webdevstudios/prettier-config-js-php-coding-standards` which will, e.g. in `index.js` do something like:
 
 ```js
-module.export = {
+module.exports = {
     require( '@webdevstudios/prettier-config-js-coding-standards' ),
     require( '@webdevstudios/prettier-config-php-coding-standards' ),
 };
@@ -29,7 +29,7 @@ module.export = {
 The other way to handle this is to have an all package, essentially `@webdevstudios/prettier-config-coding-standards` which will:
 
 ```js
-module.export = {
+module.exports = {
     require( '@webdevstudios/prettier-config-js-coding-standards' ),
     require( '@webdevstudios/prettier-config-php-coding-standards' ),
     require( '@webdevstudios/prettier-config-css-coding-standards' ),
@@ -41,7 +41,7 @@ module.export = {
 The other option is to instruct someone to NOT use the `package.json:prettier` option and instead create a `.prettierrc.js` file that will have:
 
 ```js
-module.export = {
+module.exports = {
     require( '@webdevstudios/prettier-config-js-coding-standards' ),
     require( '@webdevstudios/prettier-config-php-coding-standards' ),
     require( '@webdevstudios/prettier-config-css-coding-standards' ),
@@ -55,7 +55,7 @@ I think the best option is the 2nd one, where we have an all package, `@webdevst
 If you installed `@webdevstudios/js-coding-standards` we would have:
 
 ```js
-module.export = {
+module.exports = {
     require.resolve( '@webdevstudios/prettier-config-js-coding-standards' ),
     require.resolve( '@webdevstudios/prettier-config-php-coding-standards' ),
 };
