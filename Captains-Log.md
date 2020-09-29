@@ -4,7 +4,11 @@
 
 ## 09.29.2020
 
-### Integrating Prettier with PHP
+### TLDR
+
+## - Finding our options for using Prettier with PHP are slim, may have to look into maybe using `php-cs-fixer` instead
+
+### Notes
 
 Okay, now that I have JS out of the way, time to start doing the same with PHP...
 
@@ -66,3 +70,9 @@ So, if you had `@webdevstudios/prettier-config-js-coding-standards` installed, b
 Of course I do not know if require.resolve will work that way but because `index.js` is a JS file, I can write some functions maybe...
 
 - Okay, this package now exists: https://www.npmjs.com/package/@webdevstudios/prettier-config-coding-standards and is now on js-coding-standards: https://www.npmjs.com/package/@webdevstudios/js-coding-standards#121
+
+I'm finding that the Prettier for PHP options are slim, and that we might not be able to use it, may need to look into `php-cs-fixer` instead.
+
+See [https://github.com/WebDevStudios/js-coding-standards/wiki/Captains-Log#09292020](https://github.com/WebDevStudios/js-coding-standards/wiki/Captains-Log#09292020) for more details
+
+---
