@@ -64,3 +64,5 @@ module.export = {
 So, if you had `@webdevstudios/prettier-config-js-coding-standards` installed, because you installed `@webdevstudios/js-coding-standards` it would load that config.
 
 Of course I do not know if require.resolve will work that way but because `index.js` is a JS file, I can write some functions maybe...
+
+- Okay, this package now exists: https://www.npmjs.com/package/@webdevstudios/prettier-config-coding-standards and is now on js-coding-standards: https://www.npmjs.com/package/@webdevstudios/js-coding-standards#121
