@@ -1,1 +1,1 @@
-Deprecated Friday, 7/10/2020
+Please see [#wdscodingstandards](https://twitter.com/hashtag/wdscodingstandards?src=hashtag_click&f=live) on Twitter to follow along.
