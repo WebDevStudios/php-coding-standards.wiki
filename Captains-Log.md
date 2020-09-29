@@ -1,8 +1,10 @@
 `@see` [#wdscodingstandards](https://twitter.com/hashtag/wdscodingstandards?src=hashtag_click&f=live) Follow along on Twitter.
 
-### 09.29.2020
+---
 
-#### Integrating Prettier with PHP
+## 09.29.2020
+
+### Integrating Prettier with PHP
 
 Okay, now that I have JS out of the way, time to start doing the same with PHP...
 
