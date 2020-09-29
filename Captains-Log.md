@@ -6,7 +6,7 @@
 
 ### TLDR
 
-## - Finding our options for using Prettier with PHP are slim, may have to look into maybe using `php-cs-fixer` instead
+- Finding our options for using Prettier with PHP are slim, may have to look into maybe using `php-cs-fixer` instead
 
 ### Notes
 
