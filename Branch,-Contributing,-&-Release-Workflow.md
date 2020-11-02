@@ -19,11 +19,14 @@ For all NPM packages, run `npm version --no-git-tag-version <tag>` _without a `v
 
 #### Release Checklist
 
-- [ ] Bump version in README
-- [ ] Bump version in `package*.json` using `npm version --no-git-tag-version <tag>`
-- [ ] Add Tag to Git
-- [ ] Run `npx npm-pack-all` and upload `.tar.gz` with the release
+_Note, you no longer have to update a Changelog, we will note those changes in the Github release._
+
+- [ ] Bump version in `package*.json` using `npm version MAJOR|MINOR|PATCH` (allowing the `vX.X.X` tag) and push that up to Github
 - [ ] `npm publish` to npmjs.org
+- [ ] Run `npx npm-pack-all` and upload `.tar.gz` with the release
+- [ ] Create a release in Github documenting the changes
+	- [ ] Add the `.tar.gz` from above
+	- [ ] Document how to install that version
 
 ### Composer Packages
 
