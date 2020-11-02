@@ -2,8 +2,6 @@ For `php-coding-standards`, `js-coding-standards`, and `css-coding-standards` we
 
 ________
 
-If your fix is not a hotfix, follow the below strategy:
-
 1. Branch off `master`
 2. Submit PR against `master` (add notes in `README.md` to `Unreleased` section)
 3. Merge into `master`
